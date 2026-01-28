@@ -1,9 +1,9 @@
-import {t} from "@lingui/macro";
+import { t } from "@lingui/macro";
 import classes from "./FloatingPoweredBy.module.scss";
 import classNames from "classnames";
-import React, {useMemo} from "react";
-import {iHavePurchasedALicence, isHiEvents} from "../../../utilites/helpers.ts";
-import {getConfig} from "../../../utilites/config.ts";
+import React, { useMemo } from "react";
+import { iHavePurchasedALicence, isHiEvents } from "../../../utilites/helpers.ts";
+import { getConfig } from "../../../utilites/config.ts";
 
 /**
  * (c) Hi.Events Ltd 2025
@@ -63,7 +63,7 @@ export const PoweredByFooter = (
                 target="_blank"
                 title={"Effortlessly manage events and sell tickets online with Hi.Events"}
             >
-                Hi.Events
+                PULSY based on Hi.Events
             </a>{" "}
             🚀
         </>

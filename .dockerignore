@@ -12,5 +12,5 @@ misc
 
 fly.toml
 
-frontend/.env*
+# frontend/.env*
 backend/.env*

@@ -69,8 +69,8 @@ msgstr "剩餘 {0}"
 
 #: src/components/layouts/AppLayout/Sidebar/index.tsx:81
 #: src/components/layouts/AuthLayout/index.tsx:123
-msgid "{0} logo"
-msgstr "{0} 標誌"
+#~ msgid "{0} logo"
+#~ msgstr "{0} 標誌"
 
 #: src/components/routes/events/Dashboard/index.tsx:140
 msgid "{0} organizers"
@@ -733,7 +733,7 @@ msgstr "出現意外錯誤。請重試。"
 msgid "Answer updated successfully."
 msgstr "答案更新成功。"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:61
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:62
 msgid "Any queries from product holders will be sent to this email address. This will also be used as the \"reply-to\" address for all emails sent from this event"
 msgstr "產品持有者的任何查詢都將發送到此電子郵件地址。此地址還將用作從此活動發送的所有電子郵件的“回覆至”地址"
 
@@ -1543,7 +1543,7 @@ msgstr "關閉"
 msgid "Close modal"
 msgstr "關閉視窗"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:98
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:94
 msgid "Close sidebar"
 msgstr "關閉側邊欄"
 
@@ -1887,7 +1887,7 @@ msgstr "繼續設置"
 
 #: src/components/forms/OrganizerForm/index.tsx:125
 #: src/components/modals/CreateEventModal/index.tsx:264
-#: src/components/routes/welcome/index.tsx:410
+#: src/components/routes/welcome/index.tsx:409
 msgid "Continue Setup"
 msgstr "繼續設置"
 
@@ -1899,7 +1899,7 @@ msgstr "繼續結帳"
 msgid "Continue to event creation"
 msgstr "繼續建立活動"
 
-#: src/components/routes/welcome/index.tsx:408
+#: src/components/routes/welcome/index.tsx:407
 msgid "Continue to next step"
 msgstr "繼續下一步"
 
@@ -2181,7 +2181,7 @@ msgstr "建立您自己的活動"
 msgid "Created"
 msgstr "已建立"
 
-#: src/components/routes/welcome/index.tsx:410
+#: src/components/routes/welcome/index.tsx:409
 msgid "Creating Event..."
 msgstr "建立緊活動..."
 
@@ -2189,7 +2189,7 @@ msgstr "建立緊活動..."
 msgid "Creating Organizer..."
 msgstr "建立緊主辦方..."
 
-#: src/components/routes/welcome/index.tsx:408
+#: src/components/routes/welcome/index.tsx:407
 msgid "Creating your event, please wait"
 msgstr "建立緊你嘅活動，請稍候"
 
@@ -2284,7 +2284,7 @@ msgstr "客戶姓氏"
 msgid "Customers"
 msgstr "客戶"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:55
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:56
 msgid "Customize the email and notification settings for this event"
 msgstr "自定義此事件的電子郵件和通知設置"
 
@@ -2810,7 +2810,7 @@ msgstr "符合條件的簽到列表"
 msgid "Email"
 msgstr "電子郵件"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:54
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:55
 msgid "Email & Notification Settings"
 msgstr "電子郵件和通知設置"
 
@@ -2863,7 +2863,7 @@ msgstr "重新發送電子郵件確認"
 msgid "Email confirmation resent successfully"
 msgstr "成功重新發送電子郵件確認"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:66
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:67
 msgid "Email footer message"
 msgstr "電子郵件頁腳信息"
 
@@ -2942,7 +2942,7 @@ msgstr "結束日期與時間（可選）"
 msgid "End date must be after start date"
 msgstr "結束日期必須在開始日期之後"
 
-#: src/components/routes/welcome/index.tsx:385
+#: src/components/routes/welcome/index.tsx:384
 msgid "End time (optional)"
 msgstr "結束時間（選填）"
 
@@ -2955,7 +2955,7 @@ msgid "Ended"
 msgstr "完工"
 
 #: src/components/common/LanguageSwitcher/index.tsx:18
-#: src/components/common/LanguageSwitcher/index.tsx:56
+#: src/components/common/LanguageSwitcher/index.tsx:58
 #: src/components/modals/CreateAttendeeModal/index.tsx:156
 msgid "English"
 msgstr "英語"
@@ -3155,7 +3155,7 @@ msgstr "活動地點和場地詳情"
 msgid "Event Management Platform"
 msgstr "活動管理平台"
 
-#: src/components/routes/welcome/index.tsx:352
+#: src/components/routes/welcome/index.tsx:351
 msgid "Event name"
 msgstr "活動名稱"
 
@@ -3800,7 +3800,7 @@ msgstr "返回個人資料"
 msgid "Go to Event Page"
 msgstr "前往活動頁面"
 
-#: src/components/common/ErrorDisplay/index.tsx:67
+#: src/components/common/ErrorDisplay/index.tsx:62
 msgid "Go to home page"
 msgstr "返回主頁"
 
@@ -4049,7 +4049,7 @@ msgstr "如果為空，將使用地址生成 Google 地圖鏈接"
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "如果啟用，登記工作人員可以將與會者標記為已登記或將訂單標記為已支付並登記與會者。如果禁用，關聯未支付訂單的與會者無法登記。"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:76
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:77
 msgid "If enabled, the organizer will receive an email notification when a new order is placed"
 msgstr "如果啟用，當有新訂單時，組織者將收到電子郵件通知"
 
@@ -5150,11 +5150,11 @@ msgstr "備註"
 msgid "Nothing to show yet"
 msgstr "暫無顯示內容"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:72
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:73
 msgid "Notification Settings"
 msgstr "通知設置"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:75
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:76
 msgid "Notify organizer of new orders"
 msgstr "將新訂單通知組織者"
 
@@ -6075,6 +6075,10 @@ msgstr "請稍候，我們正在準備您的發票..."
 msgid "Please wait while we prepare your orders for export..."
 msgstr "請稍候，我們正在準備導出您的訂單..."
 
+#: src/components/common/LanguageSwitcher/index.tsx:40
+msgid "Polish"
+msgstr ""
+
 #: src/components/routes/admin/Dashboard/index.tsx:245
 msgid "Popular Events (Last 14 Days)"
 msgstr "熱門活動（過去14天）"
@@ -6739,7 +6743,7 @@ msgstr "舊金山"
 
 #: src/components/common/PlatformFeesSettings/index.tsx:221
 #: src/components/common/QuestionAndAnswerList/index.tsx:142
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:80
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:81
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:129
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:132
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:166
@@ -6940,11 +6944,11 @@ msgstr "選擇貨幣"
 msgid "Select end date and time"
 msgstr "選擇結束日期與時間"
 
-#: src/components/routes/welcome/index.tsx:386
+#: src/components/routes/welcome/index.tsx:385
 msgid "Select end time"
 msgstr "選擇結束時間"
 
-#: src/components/routes/welcome/index.tsx:340
+#: src/components/routes/welcome/index.tsx:339
 msgid "Select event category"
 msgstr "選擇活動類別"
 
@@ -6977,7 +6981,7 @@ msgstr "選擇掃描器類型"
 msgid "Select start date and time"
 msgstr "選擇開始日期與時間"
 
-#: src/components/routes/welcome/index.tsx:365
+#: src/components/routes/welcome/index.tsx:364
 msgid "Select start time"
 msgstr "選擇開始時間"
 
@@ -7275,7 +7279,7 @@ msgstr "辛普森"
 msgid "Single line text box"
 msgstr "單行文本框"
 
-#: src/components/routes/welcome/index.tsx:497
+#: src/components/routes/welcome/index.tsx:496
 msgid "Skip this step"
 msgstr "跳過此步驟"
 
@@ -7378,7 +7382,7 @@ msgstr "固定價格的標準產品"
 msgid "Start Date"
 msgstr "開始日期"
 
-#: src/components/routes/welcome/index.tsx:364
+#: src/components/routes/welcome/index.tsx:363
 msgid "Start date & time"
 msgstr "開始日期同時間"
 
@@ -7553,7 +7557,7 @@ msgstr "容量分配更新成功"
 msgid "Successfully updated Check-In List"
 msgstr "簽到列表更新成功"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:43
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:44
 msgid "Successfully Updated Email Settings"
 msgstr "成功更新電子郵件設置"
 
@@ -7642,17 +7646,17 @@ msgstr "摘要"
 msgid "Summer Music Festival {0}"
 msgstr "夏日音樂節 {0}"
 
-#: src/components/routes/welcome/index.tsx:353
+#: src/components/routes/welcome/index.tsx:352
 msgid "Summer Music Festival 2025"
 msgstr "2025夏季音樂節"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:62
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:63
 msgid "Support Email"
 msgstr "支持電子郵件"
 
-#: src/components/common/LanguageSwitcher/index.tsx:40
+#: src/components/common/LanguageSwitcher/index.tsx:42
 msgid "Swedish"
 msgstr "瑞典語"
 
@@ -8029,7 +8033,7 @@ msgstr "此連結無效或已過期。"
 msgid "This link is no longer valid"
 msgstr "此連結不再有效"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:68
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:69
 msgid "This message will be included in the footer of all emails sent from this event"
 msgstr "此信息將包含在本次活動發送的所有電子郵件的頁腳中"
 
@@ -9083,7 +9087,7 @@ msgstr "歡迎回來"
 msgid "Welcome back{0} 👋"
 msgstr "歡迎回來{0} 👋"
 
-#: src/components/routes/welcome/index.tsx:473
+#: src/components/routes/welcome/index.tsx:472
 msgid "Welcome to {0}, {1} 👋"
 msgstr "歡迎嚟到 {0}，{1} 👋"
 

@@ -1,13 +1,13 @@
 import React from "react";
-import {Badge, UnstyledButton, VisuallyHidden} from '@mantine/core';
-import {IconChevronLeft} from "@tabler/icons-react";
-import {t} from "@lingui/macro";
+import { Badge, UnstyledButton, VisuallyHidden } from '@mantine/core';
+import { IconChevronLeft } from "@tabler/icons-react";
+import { t } from "@lingui/macro";
 import classes from './Sidebar.module.scss';
-import {NavItem} from "../types";
-import {NavLink} from "react-router";
+import { NavItem } from "../types";
+import { NavLink } from "react-router";
 import classNames from "classnames";
-import {useMediaQuery} from "@mantine/hooks";
-import {getConfig} from "../../../../utilites/config.ts";
+import { useMediaQuery } from "@mantine/hooks";
+import { getConfig } from "../../../../utilites/config.ts";
 
 interface SidebarProps {
     sidebarOpen: boolean;
@@ -17,11 +17,11 @@ interface SidebarProps {
 }
 
 export const Sidebar: React.FC<SidebarProps> = ({
-                                                    sidebarOpen,
-                                                    setSidebarOpen,
-                                                    navItems,
-                                                    sidebarFooter,
-                                                }) => {
+    sidebarOpen,
+    setSidebarOpen,
+    navItems,
+    sidebarFooter,
+}) => {
     const isMobile = useMediaQuery('(max-width: 768px)');
 
     const renderLinks = () => {
@@ -54,13 +54,13 @@ export const Sidebar: React.FC<SidebarProps> = ({
                         }
                         if (item.onClick) item.onClick();
                     }}
-                    className={({isActive}) =>
+                    className={({ isActive }) =>
                         `${((item.isActive ? item.isActive(isActive) : isActive) && !item.comingSoon)
                             ? classes.linkActive
                             : ""} ${classes.link}`
                     }
                 >
-                    {item.icon && <item.icon size={20} className={classes.linkIcon} stroke={1.5}/>}
+                    {item.icon && <item.icon size={20} className={classes.linkIcon} stroke={1.5} />}
                     <span>{item.label}</span>
                     {item.badge !== undefined &&
                         <Badge size="xs" radius="xl" className={classes.navBadge}>{item.badge}</Badge>}
@@ -75,11 +75,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         <div className={classNames(`${classes.sidebar} ${sidebarOpen ? classes.open : classes.closed}`)}>
             <div className={classes.logo}>
                 <NavLink to={`/manage/events`}>
-                    <img
-                        style={{maxWidth: '160px', margin: "10px auto"}}
-                        src={getConfig("VITE_APP_LOGO_LIGHT", "/logos/hi-events-text-dark.svg")}
-                        alt={t`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`}
-                    />
+                    <span style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'white', width: '100%', textAlign: 'center' }}>PULSYevents</span>
                 </NavLink>
             </div>
             <div className={classes.nav}>
@@ -94,7 +90,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 <UnstyledButton
                     className={classes.sidebarClose}
                     onClick={() => setSidebarOpen(!sidebarOpen)}>
-                    <IconChevronLeft size={20}/>
+                    <IconChevronLeft size={20} />
                     <VisuallyHidden>{t`Close sidebar`}</VisuallyHidden>
                 </UnstyledButton>
             )}

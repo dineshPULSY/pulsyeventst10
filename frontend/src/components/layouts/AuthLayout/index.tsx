@@ -1,9 +1,9 @@
-import {Navigate, Outlet} from "react-router";
+import { Navigate, Outlet } from "react-router";
 import classes from "./Auth.module.scss";
-import {t} from "@lingui/macro";
-import {useGetMe} from "../../../queries/useGetMe.ts";
-import {PoweredByFooter} from "../../common/PoweredByFooter";
-import {LanguageSwitcher} from "../../common/LanguageSwitcher";
+import { t } from "@lingui/macro";
+import { useGetMe } from "../../../queries/useGetMe.ts";
+import { PoweredByFooter } from "../../common/PoweredByFooter";
+import { LanguageSwitcher } from "../../common/LanguageSwitcher";
 import {
     IconChartBar,
     IconCreditCard,
@@ -15,9 +15,9 @@ import {
     IconTicket,
     IconUsers,
 } from '@tabler/icons-react';
-import {useMemo} from "react";
-import {getConfig} from "../../../utilites/config.ts";
-import {isHiEvents} from "../../../utilites/helpers.ts";
+import { useMemo } from "react";
+import { getConfig } from "../../../utilites/config.ts";
+import { isHiEvents } from "../../../utilites/helpers.ts";
 
 const allFeatures = [
     {
@@ -118,10 +118,7 @@ const AuthLayout = () => {
                 <div className={classes.leftPanel}>
                     <main className={classes.container}>
                         <div className={classes.logo}>
-                            <img
-                                src={getConfig("VITE_APP_LOGO_DARK", "/logos/hi-events-stacked-light.svg")}
-                                alt={t`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`}
-                            />
+                            <span style={{ fontSize: '2rem', fontWeight: 'bold' }}>PULSYevents</span>
                         </div>
                         <div className={classes.wrapper}>
                             <Outlet />

@@ -69,8 +69,8 @@ msgstr "{0} restant"
 
 #: src/components/layouts/AppLayout/Sidebar/index.tsx:81
 #: src/components/layouts/AuthLayout/index.tsx:123
-msgid "{0} logo"
-msgstr "Logo {0}"
+#~ msgid "{0} logo"
+#~ msgstr "Logo {0}"
 
 #: src/components/routes/events/Dashboard/index.tsx:140
 msgid "{0} organizers"
@@ -733,7 +733,7 @@ msgstr "Une erreur inattendue est apparue. Veuillez réessayer."
 msgid "Answer updated successfully."
 msgstr "Réponse mise à jour avec succès."
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:61
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:62
 msgid "Any queries from product holders will be sent to this email address. This will also be used as the \"reply-to\" address for all emails sent from this event"
 msgstr "Toute question des détenteurs de produits sera envoyée à cette adresse e-mail. Elle sera également utilisée comme adresse de réponse pour tous les e-mails envoyés depuis cet événement"
 
@@ -1543,7 +1543,7 @@ msgstr "Fermer"
 msgid "Close modal"
 msgstr "Fermer la fenêtre"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:98
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:94
 msgid "Close sidebar"
 msgstr "Fermer la barre latérale"
 
@@ -1887,7 +1887,7 @@ msgstr "Continuer la configuration"
 
 #: src/components/forms/OrganizerForm/index.tsx:125
 #: src/components/modals/CreateEventModal/index.tsx:264
-#: src/components/routes/welcome/index.tsx:410
+#: src/components/routes/welcome/index.tsx:409
 msgid "Continue Setup"
 msgstr "Continuer la configuration"
 
@@ -1899,7 +1899,7 @@ msgstr "Passer à la caisse"
 msgid "Continue to event creation"
 msgstr "Continuer vers la création d'événement"
 
-#: src/components/routes/welcome/index.tsx:408
+#: src/components/routes/welcome/index.tsx:407
 msgid "Continue to next step"
 msgstr "Continuer à l'étape suivante"
 
@@ -2181,7 +2181,7 @@ msgstr "Créez votre propre événement"
 msgid "Created"
 msgstr "Créé"
 
-#: src/components/routes/welcome/index.tsx:410
+#: src/components/routes/welcome/index.tsx:409
 msgid "Creating Event..."
 msgstr "Création de l'événement..."
 
@@ -2189,7 +2189,7 @@ msgstr "Création de l'événement..."
 msgid "Creating Organizer..."
 msgstr "Création de l'organisateur..."
 
-#: src/components/routes/welcome/index.tsx:408
+#: src/components/routes/welcome/index.tsx:407
 msgid "Creating your event, please wait"
 msgstr "Création de votre événement en cours, veuillez patienter"
 
@@ -2284,7 +2284,7 @@ msgstr "Nom de famille du client"
 msgid "Customers"
 msgstr "Clients"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:55
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:56
 msgid "Customize the email and notification settings for this event"
 msgstr "Personnaliser les paramètres de courrier électronique et de notification pour cet événement"
 
@@ -2811,7 +2811,7 @@ msgstr "Listes d'Enregistrement Éligibles"
 msgid "Email"
 msgstr "E-mail"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:54
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:55
 msgid "Email & Notification Settings"
 msgstr "Paramètres de courrier électronique et de notification"
 
@@ -2864,7 +2864,7 @@ msgstr "E-mail de confirmation renvoyé"
 msgid "Email confirmation resent successfully"
 msgstr "E-mail de confirmation renvoyé avec succès"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:66
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:67
 msgid "Email footer message"
 msgstr "Message de pied de page de l'e-mail"
 
@@ -2943,7 +2943,7 @@ msgstr "Date et heure de fin (optionnel)"
 msgid "End date must be after start date"
 msgstr "La date de fin doit être postérieure à la date de début"
 
-#: src/components/routes/welcome/index.tsx:385
+#: src/components/routes/welcome/index.tsx:384
 msgid "End time (optional)"
 msgstr "Heure de fin (facultatif)"
 
@@ -2956,7 +2956,7 @@ msgid "Ended"
 msgstr "Terminé"
 
 #: src/components/common/LanguageSwitcher/index.tsx:18
-#: src/components/common/LanguageSwitcher/index.tsx:56
+#: src/components/common/LanguageSwitcher/index.tsx:58
 #: src/components/modals/CreateAttendeeModal/index.tsx:156
 msgid "English"
 msgstr "Anglais"
@@ -3156,7 +3156,7 @@ msgstr "Lieu de l'événement et détails du lieu"
 msgid "Event Management Platform"
 msgstr "Plateforme de gestion d'événements"
 
-#: src/components/routes/welcome/index.tsx:352
+#: src/components/routes/welcome/index.tsx:351
 msgid "Event name"
 msgstr "Nom de l'événement"
 
@@ -3801,7 +3801,7 @@ msgstr "Revenir au profil"
 msgid "Go to Event Page"
 msgstr "Aller à la page de l'événement"
 
-#: src/components/common/ErrorDisplay/index.tsx:67
+#: src/components/common/ErrorDisplay/index.tsx:62
 msgid "Go to home page"
 msgstr "Aller à la page d'accueil"
 
@@ -4050,7 +4050,7 @@ msgstr "Si vide, l'adresse sera utilisée pour générer un lien Google Maps"
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "Si activé, le personnel d'enregistrement peut marquer les participants comme enregistrés ou marquer la commande comme payée et enregistrer les participants. Si désactivé, les participants associés à des commandes impayées ne peuvent pas être enregistrés."
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:76
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:77
 msgid "If enabled, the organizer will receive an email notification when a new order is placed"
 msgstr "Si activé, l'organisateur recevra une notification par e-mail lorsqu'une nouvelle commande sera passée"
 
@@ -5151,11 +5151,11 @@ msgstr "Notes"
 msgid "Nothing to show yet"
 msgstr "Rien à montrer pour le moment"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:72
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:73
 msgid "Notification Settings"
 msgstr "Paramètres de notification"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:75
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:76
 msgid "Notify organizer of new orders"
 msgstr "Informer l'organisateur des nouvelles commandes"
 
@@ -6076,6 +6076,10 @@ msgstr "Veuillez patienter pendant que nous préparons votre facture..."
 msgid "Please wait while we prepare your orders for export..."
 msgstr "Veuillez patienter pendant que nous préparons l'exportation de vos commandes..."
 
+#: src/components/common/LanguageSwitcher/index.tsx:40
+msgid "Polish"
+msgstr ""
+
 #: src/components/routes/admin/Dashboard/index.tsx:245
 msgid "Popular Events (Last 14 Days)"
 msgstr "Événements populaires (14 derniers jours)"
@@ -6740,7 +6744,7 @@ msgstr "San Francisco"
 
 #: src/components/common/PlatformFeesSettings/index.tsx:221
 #: src/components/common/QuestionAndAnswerList/index.tsx:142
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:80
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:81
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:129
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:132
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:166
@@ -6941,11 +6945,11 @@ msgstr "Sélectionner la devise"
 msgid "Select end date and time"
 msgstr "Sélectionnez la date et l'heure de fin"
 
-#: src/components/routes/welcome/index.tsx:386
+#: src/components/routes/welcome/index.tsx:385
 msgid "Select end time"
 msgstr "Sélectionner l'heure de fin"
 
-#: src/components/routes/welcome/index.tsx:340
+#: src/components/routes/welcome/index.tsx:339
 msgid "Select event category"
 msgstr "Sélectionner la catégorie d'événement"
 
@@ -6978,7 +6982,7 @@ msgstr "Sélectionner le type de scanner"
 msgid "Select start date and time"
 msgstr "Sélectionnez la date et l'heure de début"
 
-#: src/components/routes/welcome/index.tsx:365
+#: src/components/routes/welcome/index.tsx:364
 msgid "Select start time"
 msgstr "Sélectionner l'heure de début"
 
@@ -7276,7 +7280,7 @@ msgstr "Simpson"
 msgid "Single line text box"
 msgstr "Zone de texte sur une seule ligne"
 
-#: src/components/routes/welcome/index.tsx:497
+#: src/components/routes/welcome/index.tsx:496
 msgid "Skip this step"
 msgstr "Passer cette étape"
 
@@ -7379,7 +7383,7 @@ msgstr "Produit standard avec un prix fixe"
 msgid "Start Date"
 msgstr "Date de début"
 
-#: src/components/routes/welcome/index.tsx:364
+#: src/components/routes/welcome/index.tsx:363
 msgid "Start date & time"
 msgstr "Date et heure de début"
 
@@ -7554,7 +7558,7 @@ msgstr "Affectation de Capacité mise à jour avec succès"
 msgid "Successfully updated Check-In List"
 msgstr "Liste de pointage mise à jour avec succès"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:43
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:44
 msgid "Successfully Updated Email Settings"
 msgstr "Paramètres de messagerie mis à jour avec succès"
 
@@ -7643,17 +7647,17 @@ msgstr "Résumé"
 msgid "Summer Music Festival {0}"
 msgstr "Festival de musique d'été {0}"
 
-#: src/components/routes/welcome/index.tsx:353
+#: src/components/routes/welcome/index.tsx:352
 msgid "Summer Music Festival 2025"
 msgstr "Festival de Musique d'Été 2025"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:62
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:63
 msgid "Support Email"
 msgstr "E-mail d'assistance"
 
-#: src/components/common/LanguageSwitcher/index.tsx:40
+#: src/components/common/LanguageSwitcher/index.tsx:42
 msgid "Swedish"
 msgstr "Suédois"
 
@@ -8030,7 +8034,7 @@ msgstr "Ce lien est invalide ou a expiré."
 msgid "This link is no longer valid"
 msgstr "Ce lien n'est plus valide"
 
-#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:68
+#: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:69
 msgid "This message will be included in the footer of all emails sent from this event"
 msgstr "Ce message sera inclus dans le pied de page de tous les e-mails envoyés à partir de cet événement"
 
@@ -9084,7 +9088,7 @@ msgstr "Bon retour"
 msgid "Welcome back{0} 👋"
 msgstr "Bon retour{0} 👋"
 
-#: src/components/routes/welcome/index.tsx:473
+#: src/components/routes/welcome/index.tsx:472
 msgid "Welcome to {0}, {1} 👋"
 msgstr "Bienvenue sur {0}, {1} 👋"
 

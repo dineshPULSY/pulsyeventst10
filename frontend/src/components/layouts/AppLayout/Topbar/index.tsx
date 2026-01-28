@@ -1,9 +1,9 @@
 import React from "react";
-import {NavLink} from "react-router";
-import {Breadcrumbs, Burger} from '@mantine/core';
+import { NavLink } from "react-router";
+import { Breadcrumbs, Burger } from '@mantine/core';
 import classes from './Topbar.module.scss';
-import {BreadcrumbItem} from "../types";
-import {GlobalMenu} from "../../../common/GlobalMenu";
+import { BreadcrumbItem } from "../types";
+import { GlobalMenu } from "../../../common/GlobalMenu";
 import { getConfig } from "../../../../utilites/config";
 
 interface TopbarProps {
@@ -17,14 +17,14 @@ interface TopbarProps {
 }
 
 export const Topbar: React.FC<TopbarProps> = ({
-                                                  sidebarOpen,
-                                                  setSidebarOpen,
-                                                  topBarShadow,
-                                                  breadcrumbItems,
-                                                  topBarContent = null,
-                                                  breadcrumbContentRight = null,
-                                                  actionGroupContent = null,
-                                              }) => {
+    sidebarOpen,
+    setSidebarOpen,
+    topBarShadow,
+    breadcrumbItems,
+    topBarContent = null,
+    breadcrumbContentRight = null,
+    actionGroupContent = null,
+}) => {
     return (
         <div className={`${classes.topBar} ${topBarShadow ? classes.withShadow : ''}`}>
             <div className={classes.topBarMain}>
@@ -37,8 +37,8 @@ export const Topbar: React.FC<TopbarProps> = ({
                     />
                 </div>
                 <div className={classes.logo}>
-                    <NavLink to={ `/manage/events` }>
-                        <img src={getConfig("VITE_APP_LOGO_LIGHT", "/logos/hi-events-text-dark.svg")} alt={`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`} className={classes.logo}/>
+                    <NavLink to={`/manage/events`}>
+                        <span style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>PULSYevents</span>
                     </NavLink>
                 </div>
 
@@ -47,14 +47,14 @@ export const Topbar: React.FC<TopbarProps> = ({
                     {actionGroupContent}
 
                     <div className={classes.menu}>
-                        <GlobalMenu/>
+                        <GlobalMenu />
                     </div>
                 </div>
             </div>
 
             <div className={classes.breadcrumbsRow}>
                 <div className={classes.breadcrumbs}>
-                    <Breadcrumbs separator={<span style={{margin: '0 4px', color: '#aaa'}}>/</span>}>
+                    <Breadcrumbs separator={<span style={{ margin: '0 4px', color: '#aaa' }}>/</span>}>
                         {breadcrumbItems.map((item, index) => (
                             <NavLink key={index} to={item.link ?? '#'}>
                                 {item.content}
